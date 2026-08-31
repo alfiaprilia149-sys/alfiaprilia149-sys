@@ -25,9 +25,9 @@ Siswa **XII RPL - SMK Telkom Malang** yang tertarik menjadi **Junior Web Develop
 ![REST API](https://img.shields.io/badge/REST%20API-005571?style=flat-square)
 
 **Soft Skill**
-Problem Solving
-Dokumentasi API 
-Kerja Sama Tim
+- Problem Solving
+- Dokumentasi API 
+- Kerja Sama Tim
 
 ---
 
