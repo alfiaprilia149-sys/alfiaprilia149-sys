@@ -39,6 +39,11 @@ Website kuliner untuk mendukung transaksi jual-beli dessert, dikembangkan sebaga
 - **Bahasa/Framework:** TypeScript, JavaScript, dibangun dengan **NestJS** dan **Prisma ORM**
 - **Fokus:** REST API untuk alur pemesanan dan manajemen data produk
 
+### 🩺 [TanyaDok - Web Kesehatan Konsul dengan Dokter](https://github.com/alfiaprilia149-sys/tanyaDok_be)
+Website Kesehatan untuk mempermudah pengguna berkonsultasi dengan dokter, dikembangkan sebagai salah satu projek tugas sekolah
+- **Bahasa/Framework:** TypeScript, JavaScript, dibangun dengan **NestJS** dan **Prisma ORM**
+- **Fokus:** REST API untuk konsultasi bersama dengan dokter
+
 ### 👩‍🍳 [KitchenLab - Aplikasi Pencarian Kelas Memasak](https://www.figma.com/design/uNsckzFVnabPGaNdAk6DWH/Untitled?node-id=0-1&p=f&t=qP8MaLtyCHL0a9F9-0)
 Aplikasi kuliner untuk membantu pengguna menemukan kelas memasak online bersama chef ahli, dikembangkan sebagai tugas sekolah bertema kewirausahaan.
 - **Peran:** Desainer Aplikasi
@@ -51,7 +56,6 @@ Sistem back-end untuk membantu pengguna mencari dan mengelola informasi tempat k
 ### 📚 [BackLibrary](https://github.com/AlfiAprilia/backend-library)
 Sistem back-end untuk manajemen perpustakaan, sudah di-deploy secara live.
 - **Bahasa/Framework:** TypeScript, JavaScript, dibangun dengan **NestJS** dan **Prisma ORM**
-- **Live demo:** backend-library-eight.vercel.app
 
 > DesserTopia, KostHunter, dan BackLibrary dibangun dengan pola arsitektur back-end yang sama: **NestJS (TypeScript)** untuk struktur server, **Prisma** sebagai ORM untuk koneksi ke database, dan REST API sebagai penghubung antara data dan aplikasi.
 > KitchenLan dibentuk dari kerja sama tim yang membutuhkan komunikasi dan problem solving yang bagus
