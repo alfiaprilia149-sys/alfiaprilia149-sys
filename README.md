@@ -26,8 +26,9 @@ Siswa **XII RPL - SMK Telkom Malang** yang tertarik menjadi **Junior Web Develop
 
 **Soft Skill**
 - Problem Solving
-- Dokumentasi API 
 - Kerja Sama Tim
+- Komunikasi yang baik
+- Dokumentasi API
 
 ---
 
